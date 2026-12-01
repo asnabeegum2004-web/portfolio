@@ -1,337 +1,217 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Mathew | Portfolio</title>
+    <meta name="description" content="Asna Beegum M. K - Computer Science Engineering Student, Web Developer and AI Enthusiast.">
+    <title>Asna Beegum M. K | Portfolio</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-            background: #f4f4f4;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        .cv-container {
-            max-width: 900px;
-            margin: 20px auto;
-            background: #fff;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            overflow: hidden;
-        }
-
-        header {
-            background: #3d3e42;
-            color: #fff;
-            padding: 60px;
-            display: flex;
-            align-items: center;
-            gap: 40px;
-        }
-
-        .profile-img {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 5px solid #fff;
-        }
-
-        .profile-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .header-text h1 {
-            font-size: 3rem;
-            font-weight: 400;
-        }
-
-        .header-text p {
-            font-size: 1.4rem;
-            font-weight: 300;
-        }
-
-        .content {
-            display: flex;
-            flex-wrap: wrap;
-        }
-
-        aside {
-            flex: 1;
-            min-width: 300px;
-            background: #ede6de;
-            padding: 50px 35px;
-        }
-
-        main {
-            flex: 2;
-            min-width: 350px;
-            padding: 50px 40px;
-        }
-
-        .sidebar-section,
-        .main-section {
-            margin-bottom: 40px;
-        }
-
-        .sidebar-section h2,
-        .main-section h2 {
-            font-size: 1.3rem;
-            border-bottom: 2px solid #ccc;
-            padding-bottom: 8px;
-            margin-bottom: 20px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-
-        .contact-item i {
-            width: 20px;
-            color: #3d3e42;
-        }
-
-        .skill-list {
-            list-style: none;
-        }
-
-        .skill-list li {
-            margin-bottom: 10px;
-        }
-
-        .experience-item {
-            margin-bottom: 30px;
-        }
-
-        .job-title {
-            display: block;
-            font-size: 1.1rem;
-            font-weight: bold;
-        }
-
-        .job-date {
-            display: block;
-            color: #777;
-            margin-bottom: 10px;
-            font-size: 0.9rem;
-        }
-
-        .experience-item ul {
-            padding-left: 20px;
-        }
-
-        .experience-item li {
-            margin-bottom: 8px;
-        }
-
-        .achievement-list {
-            padding-left: 20px;
-        }
-
-        .achievement-list li {
-            margin-bottom: 10px;
-        }
-
-        @media(max-width:768px) {
-
-            header {
-                flex-direction: column;
-                text-align: center;
-                padding: 40px 20px;
-            }
-
-            .content {
-                flex-direction: column;
-            }
-
-            aside,
-            main {
-                width: 100%;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="cv-container">
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Asna<span>.</span></a>
 
-        <header>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            <div class="profile-img">
-                <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=400&q=80"
-                    alt="Profile">
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Asna Beegum <span>M. K</span></h1>
+
+            <h2>Computer Science Engineering Student</h2>
+
+            <p class="hero-description">
+                Aspiring Web Developer and AI Enthusiast passionate
+                about building useful digital experiences and
+                exploring innovative technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    View My Projects
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+
+                <a href="Asna-Resume.pdf"
+                  class="btn primary-btn"
+                  download>
+                  Download Resume
+                </a>
             </div>
-
-            <div class="header-text">
-                <h1>Asna Beegum.M.K</h1>
-                <p>B.Tech Computer Science Student</p>
-            </div>
-
-        </header>
-
-        <div class="content">
-
-            <aside>
-
-                <div class="sidebar-section">
-                    <h2>Contact Details</h2>
-
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>asnabeegum2004@gmail.com</span>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <span>+91 8089532223</span>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fas fa-location-dot"></i>
-                        <span>Kozhikode, Kerala</span>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
-                        <span>linkedin.com/in/asnabeegum</span>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fab fa-github"></i>
-                        <span>github.com/asnabeegum</span>
-                    </div>
-                </div>
-
-                <div class="sidebar-section">
-                    <h2>Education</h2>
-
-                    <div class="education-item">
-                        <p><strong>B.Tech Computer Science & Engineering</strong></p>
-                        <p>KMCT college of Engineering for womens</p>
-                        <p>2023 - Present</p>
-                    </div>
-                </div>
-
-                <div class="sidebar-section">
-                    <h2>Skills</h2>
-
-                    <ul class="skill-list">
-                        <li>Python</li>
-                        <li>Django</li>
-                        <li>Django REST Framework</li>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JavaScript</li>
-                        <li>React.js</li>
-                        <li>Bootstrap</li>
-                        <li>MySQL</li>
-                        <li>Git & GitHub</li>
-                    </ul>
-                </div>
-
-            </aside>
-
-            <main>
-
-                <div class="main-section">
-                    <h2>Profile Summary</h2>
-
-                    <p>
-                        Motivated B.Tech Computer Science student with a strong
-                        foundation in software development and web technologies.
-                        Skilled in Python, Django, HTML, CSS, JavaScript,
-                        React, and database management. Passionate about
-                        building innovative web applications and continuously
-                        learning new technologies.
-                    </p>
-                </div>
-
-                <div class="main-section">
-                    <h2>Projects</h2>
-
-                    <div class="experience-item">
-                        <span class="job-title">
-                            Chronic disease risk prediction using machine learning
-                        </span>
-
-                        <span class="job-date">
-                            Academic Project
-                        </span>
-
-                        <ul>
-                            <li>To predict the risk of developing chronic diseases at an early stage.</li>
-                            <li>To assist doctors in making faster and more accurate clinical decisions.</li>
-                            <li>To identify high-risk individuals for preventive healthcare.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item">
-                        <span class="job-title">
-                            Fake news detection using machine learning
-                        </span>
-
-                        <span class="job-date">
-                            Mini Project
-                        </span>
-
-                        <ul>
-                            <li>To identify fake and misleading news articles automatically</li>
-                            <li>To reduce the spread of misinformation.</li>
-                            <li>To assist readers in verifying the authenticity of news.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item">
-                        <span class="job-title">
-                            Personal Portfolio Website
-                        </span>
-
-                        <span class="job-date">
-                            Personal Project
-                        </span>
-
-                        <ul>
-                            <li>Designed and developed a responsive portfolio website.</li>
-                            <li>Showcased projects, skills, and educational details.</li>
-                            <li>Deployed using GitHub and Netlify.</li>
-                        </ul>
-                    </div>
-
-                </div>
-
-                <div class="main-section">
-                    <h2>Achievements</h2>
-
-                    <ul class="achievement-list">
-                        <li>Completed multiple web development projects using Django.</li>
-                        <li>Actively learning React.js and REST API development.</li>
-                        <li>Participated in coding workshops and technical events.</li>
-                        <li>Built responsive websites using HTML, CSS, and Bootstrap.</li>
-                    </ul>
-                </div>
-
-            </main>
-
         </div>
 
-    </div>
+        
+        <div class="hero-image">
+            <img src="images/profile.jpeg"
+                 alt="Asna Beegum"
+                 class="profile-photo">
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am a B.Tech Computer Science Engineering student
+            at KMCT College of Engineering for Women, with a
+            CGPA of 9.04 and an Honours degree in Machine Learning.
+
+            I have hands-on experience in Python Full Stack
+            Development and AI & Data Science through internships
+            and academic projects.
+
+            I am interested in web development, AI-powered tools,
+            and creating responsive and user-friendly websites.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">C</div>
+            <div class="skill-card">Django Basics</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card">Claude</div>
+            <div class="skill-card">GitHub Copilot</div>
+            <div class="skill-card">AWS Basics</div>
+            <div class="skill-card">Machine Learning</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>AI-Based Indoor Navigation System</h3>
+                <p>
+                    An ongoing final-year project developing an
+                    indoor navigation system using graph-based
+                    pathfinding and intelligent route guidance.
+                </p>
+                <span>Technologies: Project-specific tools and algorithms</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Smart Health Risk Prediction</h3>
+                <p>
+                    A machine learning project that predicts
+                    chronic disease risk using medical and
+                    lifestyle data.
+                </p>
+                <span>Technologies: Python, Machine Learning</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Fake News Detection</h3>
+                <p>
+                    A machine learning system designed to
+                    classify news articles as real or fake
+                    using text classification techniques.
+                </p>
+                <span>Technologies: Python, Machine Learning</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <h2 class="section-title">Internship Experience</h2>
+
+        <div class="experience-card">
+            <h3>Python Full Stack Development Intern</h3>
+            <p>Softroniics | June 2026</p>
+            <p>
+                Gained hands-on experience in Python-based
+                web application development and practical
+                software development exercises.
+            </p>
+        </div>
+
+        <div class="experience-card">
+            <h3>AI & Data Science Intern</h3>
+            <p>PACELAB Redefining Technology | June 2025</p>
+            <p>
+                Worked with Python-based machine learning
+                workflows, data preprocessing, model building
+                and model evaluation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+            <h3>B.Tech Computer Science Engineering</h3>
+            <p>Honours in Machine Learning</p>
+            <p>KMCT College of Engineering for Women</p>
+            <p>CGPA: 9.04 / 10</p>
+            <p>Expected Graduation: 2027</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p>I'm open to learning opportunities and collaboration.</p>
+
+        <div class="contact-links">
+            <a href="mailto:asnabeegum2004@gmail.com">
+                Email Me
+            </a>
+
+            <a href="https://linkedin.com/in/asna-beegum-m-k-4b8817331"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/asnabeegum2004-web"
+               target="_blank">
+                GitHub
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Asna Beegum M. K. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
-
 </html>
